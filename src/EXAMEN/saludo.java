@@ -12,5 +12,7 @@ public class saludo {
 				+ "");
 		int num=input.nextInt();
 		System.out.println("Es primo");
+		
+		System.out.println("ARCHIVO modicado con la primera rama");
 	}
 }
